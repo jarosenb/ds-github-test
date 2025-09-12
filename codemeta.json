@@ -1,3 +1,10 @@
 {
-  "codemeta": true
+    "@context": "https://w3id.org/codemeta/3.0",
+    "type": "SoftwareSourceCode",
+    "description": "this is a test software repo this is a test software repo this is a test software repo this is a test software repo this is a test software repo this is a test software repo this is a test software repo this is a test software repo",
+    "license": "https://spdx.org/licenses/BSD-3-Clause",
+    "name": "Test Software Repo JAR CodeMeta",
+    "operatingSystem": "MacOS",
+    "programmingLanguage": "Python",
+    "runtimePlatform": "Python"
 }
